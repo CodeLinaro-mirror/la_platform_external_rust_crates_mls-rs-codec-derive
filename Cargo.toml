@@ -12,7 +12,7 @@
 [package]
 edition = "2021"
 name = "mls-rs-codec-derive"
-version = "0.1.0"
+version = "0.1.1"
 description = "Derive macro crate for mls-rs-codec"
 homepage = "https://github.com/awslabs/mls-rs"
 keywords = [
