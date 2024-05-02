@@ -28,6 +28,7 @@ rust_proc_macro {
     cargo_pkg_version: "0.1.1",
     srcs: ["src/lib.rs"],
     edition: "2021",
+    cfgs: ["mls_build_async"],
     rustlibs: [
         "libdarling",
         "libproc_macro2",
