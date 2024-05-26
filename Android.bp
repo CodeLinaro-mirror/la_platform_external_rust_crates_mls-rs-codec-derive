@@ -26,8 +26,9 @@ rust_proc_macro {
     crate_name: "mls_rs_codec_derive",
     cargo_env_compat: true,
     cargo_pkg_version: "0.1.1",
-    srcs: ["src/lib.rs"],
+    crate_root: "src/lib.rs",
     edition: "2021",
+    cfgs: ["mls_build_async"],
     rustlibs: [
         "libdarling",
         "libproc_macro2",
