@@ -1,4 +1,0 @@
-{
-  "run_cargo": false,
-  "extra_cfg": ["mls_build_async"]
-}
